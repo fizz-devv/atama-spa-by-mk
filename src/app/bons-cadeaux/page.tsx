@@ -37,7 +37,7 @@ export default function BonsCadeauxPage() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         {/* Bloc 1 — Présentation éditoriale & duo photos réelles */}
         <section className="grid items-center gap-10 lg:grid-cols-12">
-          <div className="lg:col-span-6">
+          <div className="lg:col-span-5">
             <p className="text-xs font-medium uppercase tracking-[0.18em] text-[#9E513A]">
               Cartes &amp; Bons Cadeaux
             </p>
@@ -60,7 +60,7 @@ export default function BonsCadeauxPage() {
             <div className="mt-6 flex flex-wrap gap-2.5">
               <a
                 href={SPA_INFO.phoneHref}
-                className="inline-flex items-center gap-2 rounded-full bg-[#9E513A] px-5 py-2.5 text-xs font-medium text-[#FFFDF9] transition-colors hover:bg-[#823F2B]"
+                className="inline-flex items-center gap-2 rounded-full bg-[#9E513A] px-5 py-2.5 text-xs font-medium whitespace-nowrap text-[#FFFDF9] transition-colors hover:bg-[#823F2B]"
               >
                 <Phone className="h-3.5 w-3.5" aria-hidden="true" />
                 {SPA_INFO.phoneDisplay}
@@ -76,7 +76,7 @@ export default function BonsCadeauxPage() {
                 href={SPA_INFO.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-[#E5D9CA] bg-[#FFFDF9] px-5 py-2.5 text-xs font-medium text-[#231C18] transition-colors hover:border-[#C98B74]"
+                className="inline-flex items-center gap-2 rounded-full border border-[#E5D9CA] bg-[#FFFDF9] px-5 py-2.5 text-xs font-medium whitespace-nowrap text-[#231C18] transition-colors hover:border-[#C98B74]"
               >
                 <Instagram
                   className="h-3.5 w-3.5 text-[#9E513A]"
@@ -87,24 +87,24 @@ export default function BonsCadeauxPage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-12 gap-4 lg:col-span-6">
-            <div className="relative col-span-7 aspect-[4/3] overflow-hidden rounded-3xl border border-[#E5D9CA] bg-[#F0E8DD]">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:col-span-7">
+            <div className="relative aspect-[16/9] overflow-hidden rounded-3xl border border-[#E5D9CA] bg-[#F0E8DD]">
               <Image
                 src={SPA_IMAGES.menuEasel.src}
                 alt={SPA_IMAGES.menuEasel.alt}
                 fill
                 priority
-                sizes="(max-width: 1024px) 60vw, 30vw"
-                className="object-cover"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 29vw"
+                className="object-cover object-center"
               />
             </div>
-            <div className="relative col-span-5 aspect-[4/3] overflow-hidden rounded-3xl border border-[#E5D9CA] bg-[#F0E8DD] sm:aspect-auto">
+            <div className="relative aspect-[16/9] overflow-hidden rounded-3xl border border-[#E5D9CA] bg-[#F0E8DD]">
               <Image
                 src={SPA_IMAGES.logoWall.src}
                 alt={SPA_IMAGES.logoWall.alt}
                 fill
-                sizes="(max-width: 1024px) 40vw, 22vw"
-                className="object-cover"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 29vw"
+                className="object-cover object-center"
               />
             </div>
           </div>

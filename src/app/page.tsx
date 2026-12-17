@@ -257,8 +257,8 @@ export default function HomePage() {
         </div>
 
         {/* Bandeau infos pratiques rapide */}
-        <div className="mt-10 grid gap-6 rounded-3xl border border-[#E5D9CA] bg-[#FFFDF9] p-6 sm:p-8 lg:grid-cols-12 lg:items-center">
-          <div className="space-y-2 lg:col-span-5">
+        <div className="mt-10 flex flex-col gap-6 rounded-3xl border border-[#E5D9CA] bg-[#FFFDF9] p-6 sm:p-8 lg:flex-row lg:items-center lg:justify-between lg:gap-8">
+          <div className="min-w-0 flex-1 space-y-1.5">
             <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#9E513A]">
               Nous trouver à Montpellier
             </p>
@@ -271,32 +271,37 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="flex items-start gap-2.5 text-sm text-[#695D56] lg:col-span-3">
+          <div className="flex shrink-0 items-start gap-2.5 text-sm text-[#695D56]">
             <Clock
               className="mt-0.5 h-4 w-4 shrink-0 text-[#9E513A]"
               aria-hidden="true"
             />
-            <div>
-              <p className="font-medium text-[#231C18]">Lun–Ven : 09h00 – 20h00</p>
+            <div className="whitespace-nowrap">
+              <p className="font-medium text-[#231C18]">
+                Lun–Ven : 09h00 – 20h00
+              </p>
               <p>Sam : 09h00 – 19h00 · Dim : Fermé</p>
             </div>
           </div>
 
-          <div className="flex flex-col gap-2.5 sm:flex-row lg:col-span-4 lg:justify-end">
+          <div className="flex shrink-0 flex-col gap-2.5 sm:flex-row sm:items-center">
             <a
               href={SPA_INFO.phoneHref}
-              className="inline-flex items-center justify-center gap-2 rounded-full border border-[#E5D9CA] bg-[#FAF6F0] px-5 py-3 text-xs font-medium text-[#231C18] transition-colors hover:border-[#C98B74]"
+              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full border border-[#E5D9CA] bg-[#FAF6F0] px-5 py-3 text-xs font-medium whitespace-nowrap text-[#231C18] transition-colors hover:border-[#C98B74]"
             >
-              <Phone className="h-3.5 w-3.5 text-[#9E513A]" aria-hidden="true" />
+              <Phone
+                className="h-3.5 w-3.5 shrink-0 text-[#9E513A]"
+                aria-hidden="true"
+              />
               {SPA_INFO.phoneDisplay}
             </a>
             <a
               href={SPA_INFO.googleMapsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#231C18] px-5 py-3 text-xs font-medium uppercase tracking-[0.1em] text-[#FFFDF9] transition-colors hover:bg-[#9E513A]"
+              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-[#231C18] px-5 py-3 text-xs font-medium uppercase tracking-[0.1em] whitespace-nowrap text-[#FFFDF9] transition-colors hover:bg-[#9E513A]"
             >
-              <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
+              <MapPin className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               Google Maps
             </a>
           </div>

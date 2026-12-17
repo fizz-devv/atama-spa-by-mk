@@ -93,10 +93,12 @@ export default function AccesContactPage() {
                   {SPA_INFO.ratings.planityBreakdown.map((item) => (
                     <div
                       key={item.label}
-                      className="flex items-center justify-between rounded-xl border border-[#E5D9CA] bg-[#FAF6F0] px-3 py-2"
+                      className="flex items-center justify-between gap-2 rounded-xl border border-[#E5D9CA] bg-[#FAF6F0] px-2.5 py-2 sm:px-3"
                     >
-                      <span className="text-[#695D56]">{item.label}</span>
-                      <span className="font-semibold text-[#231C18]">
+                      <span className="min-w-0 leading-snug text-[#695D56]">
+                        {item.label}
+                      </span>
+                      <span className="shrink-0 font-semibold whitespace-nowrap text-[#231C18]">
                         {item.score}
                       </span>
                     </div>
